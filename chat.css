@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #F2F2F2;
+}
+
+.container {
+    background-color: #E5DDD5;
+    display: flex;
+    width: 400px;
+    height: 500px;
+    flex-direction: column;
+    border-radius: 12px;
+    margin: auto;
+    margin-top: 54px;
+    overflow: hidden;
+}
+
+#nav{
+    background-color: #075E54;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+}
+
+#section{
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.message{
+    max-width: 70%;
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
+
+.userA{
+    background-color: #DCF8C6;
+    align-self: flex-start;
+}
+
+.userB{
+    background-color: #FFF;
+    align-self: flex-end;
+}
+
+#foot{
+    background-color: #FFFFFF;
+    display: flex;
+    gap: 5px;
+    padding: 5px;
+}
+
+#user{
+    height: 30px;
+}
+
+#text{
+    flex: 1;
+    height: 26px;
+}
+
+#sendBtn{
+    background-color: #075E54;
+    color: white;
+    border: none;
+    padding: 0 12px;
+    cursor: pointer;
+}
